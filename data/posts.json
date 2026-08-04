@@ -1,0 +1,34 @@
+[
+    {
+        "id": 4,
+        "title": "Building a Useful Live Filter",
+        "date": "2026-07-12",
+        "category": "JavaScript",
+        "summary": "How I made the project and blog content searchable without refreshing the page.",
+        "content": "The live filter helps visitors quickly find projects and blog posts. I implemented it by listening for input in the search box and converting the search query to lowercase. I then compared the query with each card's title, category, and description. One challenge was that the blog cards are created dynamically after the JSON data loads. At first, the filter could not find those cards because they were not yet part of the page. I solved this by setting up the blog filter only after all the posts had been added to the DOM. This feature taught me that the timing of JavaScript code is important when working with dynamically generated elements."
+    },
+    {
+        "id": 3,
+        "title": "Creating Friendly Contact Form Validation",
+        "date": "2026-07-08",
+        "category": "Accessibility",
+        "summary": "How I added clear inline error messages and an accessible success state to my contact form.",
+        "content": "The contact form validation checks the visitor's information before allowing the form to continue. I prevented the form's default submission and checked the name, email, subject, and message fields individually. Each field has its own error element so that feedback appears directly below the relevant input. A challenge was making the validation helpful without making the form frustrating to use. I improved the experience by clearing an error as soon as the visitor begins correcting the field. I also used the aria-invalid attribute to make the feedback more accessible. I learned that good form validation should guide the user instead of simply telling them that something is wrong."
+    },
+    {
+        "id": 2,
+        "title": "Rendering Blog Posts from JSON",
+        "date": "2026-07-03",
+        "category": "JavaScript",
+        "summary": "Why I separated the blog content from the HTML and generated each post card from JSON data.",
+        "content": "I stored the blog posts as objects inside a JSON array instead of writing each post directly in the HTML file. My JavaScript fetches the JSON file, sorts the posts from newest to oldest, formats each publication date, and creates the post cards automatically. The most recent post also receives a Latest Post badge. One challenge was learning that fetch does not work when the HTML file is opened directly with a file address. I solved this by running the website through Live Server. This feature taught me how separating data from page markup reduces repetition and makes the blog easier to update."
+    },
+    {
+        "id": 1,
+        "title": "Making Dark Mode Persist",
+        "date": "2026-06-27",
+        "category": "Design Systems",
+        "summary": "How I used CSS variables and localStorage to save the visitor's preferred color theme.",
+        "content": "The theme switcher allows visitors to change the website between light and dark modes. I created both themes with CSS custom properties and used JavaScript to change the data-theme attribute on the page. The selected theme is saved in localStorage so it remains active when the visitor reloads the page or navigates to another section. My main challenge was preventing the light theme from appearing briefly before the saved dark theme loaded. I solved this by applying the stored preference early in the page-loading process. I learned that even a small interface feature can involve HTML structure, CSS design, JavaScript logic, accessibility, and browser storage."
+    }
+]
