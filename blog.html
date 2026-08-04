@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Blog | Nainan</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/theme.js"></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+        <div id="header-placeholder"></div>
+        <main id="main">
+            <header class="page-hero">
+                <div class="container">
+                    <p class="eyebrow">Development journal</p>
+                    <h1>
+                        Notes from the
+                        <span class="accent">building process.</span>
+                    </h1>
+                    <p class="lead">
+                        Short reflections on how I approached this portfolio's JavaScript features, the problems I met, and what I learned.
+                    </p>
+                </div>
+            </header>
+            <section class="section">
+                <div class="container">
+                    <div class="filter-bar">
+                        <label class="skip-link" for="filter-input">Search posts</label>
+                        <input id="filter-input" type="search" placeholder="Search posts by title, category, or summary…">
+                    </div>
+                    <div id="blog-list" class="post-grid" aria-live="polite"></div>
+                    <p id="no-results" class="no-results" hidden="">No posts match that search. Try another word.</p>
+                </div>
+            </section>
+        </main>
+        <div id="footer-placeholder"></div>
+        <script src="js/components.js"></script>
+        <script src="js/filter.js"></script>
+        <script src="js/blog.js"></script>
+    </body>
+</html>
